@@ -12,43 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Ratifa =====
-[1]Ratifa      |07:34:43 | 31-12-2026| login OK @ratiifaa | score=5130 rank=827
-[1]Ratifa      |07:34:43 | 31-12-2026| serverTime=2026-12-31T07:34:43.000Z local=2026-12-31T07:34:43.187Z
+[1]Ratifa      |07:47:33 | 01-01-2027| login OK @ratiifaa | score=5190 rank=800
+[1]Ratifa      |07:47:33 | 01-01-2027| serverTime=2027-01-01T07:47:33.000Z local=2027-01-01T07:47:33.470Z
 --> [1]Ratifa menjalankan: Claim Daily
-[1]Ratifa      |07:34:44 | 31-12-2026| daily: OK +10 poin score=5140
---> [1]Ratifa menjalankan: Auto All Tasks (5 pending)
-[1]Ratifa      |07:34:46 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ratiifaa/status/2138539050516298266
-[1]Ratifa      |07:34:46 | 31-12-2026| delay 10s...
-[1]Ratifa      |07:34:58 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ratiifaa/status/2138538844229922070
-[1]Ratifa      |07:34:58 | 31-12-2026| delay 10s...
-[1]Ratifa      |07:35:09 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ratiifaa/status/2138538819229686473
-[1]Ratifa      |07:35:09 | 31-12-2026| delay 10s...
-[1]Ratifa      |07:35:21 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ratiifaa/status/2138539122883610533
-[1]Ratifa      |07:35:21 | 31-12-2026| delay 10s...
-[1]Ratifa      |07:35:32 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ratiifaa/status/2138539029049858070
-[1]Ratifa      |07:35:32 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Ratifa      |07:35:33 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/ratiifaa/status/2138539135687252834
+[1]Ratifa      |07:47:35 | 01-01-2027| daily: OK +10 poin score=5200
+--> [1]Ratifa menjalankan: Auto All Tasks (3 pending)
+[1]Ratifa      |07:47:36 | 01-01-2027| [1/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/ratiifaa/status/2138904483945466637
+[1]Ratifa      |07:47:36 | 01-01-2027| delay 10s...
+[1]Ratifa      |07:47:48 | 01-01-2027| [2/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/ratiifaa/status/2138904443589548004
+[1]Ratifa      |07:47:48 | 01-01-2027| delay 10s...
+[1]Ratifa      |07:47:59 | 01-01-2027| [3/3] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/ratiifaa/status/2138904521886856691
+[1]Ratifa      |07:47:59 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Ratifa      |07:48:01 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/ratiifaa/status/2138904617126128973
 --> [1]Ratifa menjalankan: Watch Anime
-[1]Ratifa      |07:35:34 | 31-12-2026| watch: semua video sudah completed
+[1]Ratifa      |07:48:01 | 01-01-2027| watch: semua video sudah completed
 --> [1]Ratifa menjalankan: Read Article
-[1]Ratifa      |07:35:35 | 31-12-2026| news: 38/38 artikel selesai dibaca
-[1]Ratifa      |07:35:36 | 31-12-2026| mint eligibility: {"userId":"1748188733789360128","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@ratifaranisa","status":"submitted","revision":"2ffd9848-36c7-4331-8e9e-dc4a24e6f
-[1]Ratifa      |07:35:36 | 31-12-2026| news: semua artikel sudah dibaca
+[1]Ratifa      |07:48:02 | 01-01-2027| news: 38/38 artikel selesai dibaca
+[1]Ratifa      |07:48:02 | 01-01-2027| mint eligibility: {"userId":"1748188733789360128","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@ratifaranisa","status":"submitted","revision":"2ffd9848-36c7-4331-8e9e-dc4a24e6f
+[1]Ratifa      |07:48:02 | 01-01-2027| news: semua artikel sudah dibaca
 --> [1]Ratifa menjalankan: Quiz Anime
 --> [1]Ratifa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Ratifa      |07:35:37 | 31-12-2026| music: kedua misi sudah tercapai, stop
-[1]Ratifa      |07:35:37 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Ratifa      |07:35:37 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ratifa      |07:35:37 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ratifa      |07:48:04 | 01-01-2027| music: kedua misi sudah tercapai, stop
+[1]Ratifa      |07:48:04 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Ratifa      |07:48:04 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Ratifa      |07:48:04 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Ratifa menjalankan: Claim Missions
-[1]Ratifa      |07:35:38 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Ratifa      |07:35:38 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ratifa      |07:35:38 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ratifa      |07:48:04 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Ratifa      |07:48:04 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Ratifa      |07:48:04 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Ratifa menjalankan: Check Eligibility
 
 --- eligibility [1]Ratifa ---
-  @ratiifaa | score=5130 rank=827
-  tasks    [##########----------] 5/10
+  @ratiifaa | score=5190 rank=800
+  tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Ratifa menjalankan: Read Manga
-[1]Ratifa      |07:35:40 | 31-12-2026| manga: 0/13 chapter belum completed
+[1]Ratifa      |07:48:07 | 01-01-2027| manga: 0/13 chapter belum completed
 --> [1]Ratifa menjalankan: Get Gift
-[1]Ratifa      |07:35:42 | 31-12-2026| gift: 3/12 belum diterima
-[1]Ratifa      |07:35:42 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ratifa      |07:35:44 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ratifa      |07:35:47 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ratifa      |07:48:09 | 01-01-2027| gift: 3/12 belum diterima
+[1]Ratifa      |07:48:09 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ratifa      |07:48:12 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ratifa      |07:48:14 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Ratifa menjalankan: Setup Profile
-[1]Ratifa      |07:35:50 | 31-12-2026| profile: bio="https://x.com/ratiifaa" fav=mony rewardAt=1791689911
-[1]Ratifa      |07:35:50 | 31-12-2026| profile: bonus sudah diklaim, skip
+[1]Ratifa      |07:48:17 | 01-01-2027| profile: bio="https://x.com/ratiifaa" fav=mony rewardAt=1791689911
+[1]Ratifa      |07:48:17 | 01-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Ratifa menjalankan: Bind Wallet
-[1]Ratifa      |07:35:50 | 31-12-2026| wallet: sudah terikat 3oTPxHc22h... (solana)
+[1]Ratifa      |07:48:17 | 01-01-2027| wallet: sudah terikat 3oTPxHc22h... (solana)
 
 == RINGKASAN ==
-- Ratifa: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Ratifa: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
